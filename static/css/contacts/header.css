@@ -1,0 +1,25 @@
+.contacts__header {
+    width: 90%;
+    margin: auto;
+    padding: calc(var(--base-size) * 4) calc(var(--base-size) * 2.75);
+    background-color: var(--primary-background);
+    border-radius: calc(var(--base-size) * .5);
+}
+
+.contacts__header .contacts__header-top {
+    font-size: calc(var(--base-size) * 2.17875);
+    font-family: var(--font-header);
+    text-align: center;
+    color: var(--secondary-color);
+    font-weight: 900;
+}
+
+.contacts__header .contacts__header-top a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    transition: color 1.5s ease;
+}
+
+.contacts__header .contacts__header-top a:hover {
+    color: var(--tertiary-color);
+}

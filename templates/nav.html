@@ -1,0 +1,164 @@
+{% load static %}
+
+<nav>
+    <div class="left-nav">
+        <div class="enquire">
+            <span>
+                <i class="fa-solid fa-question"></i>
+            </span>
+            have any questions?
+        </div>
+        <div class="email">
+            <span>
+                <i class="fa-solid fa-envelope"></i>
+            </span>
+            <a href="mailto:globalenglish331@gmail.com">
+                globalenglish331@gmail.com
+            </a>
+        </div>
+    </div>
+    <div class="update">
+        only few seats left -> <span data-bs-toggle="modal" data-bs-target="#exampleModal"
+                                style="cursor: pointer;">
+            Donate
+        </span>
+    </div>
+</nav>
+
+<div class="header">
+    <div class="logo">
+        <a href="">
+            <img
+                src="{% static 'images/global/logo.png' %}" alt=""
+            >
+        </a>
+    </div>
+    <div class="nav-links">
+        <ul>
+            <li>
+                <a href="{% url 'home:home' %}">
+                    Home
+                </a>
+            </li>
+            <li>
+                <a href="{% url 'home:home' %}">
+                    About
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    TedTalks
+                </a>
+            </li>
+            <li>
+                <a href="{% url 'courses:courses' %}">
+                    Courses
+                </a>
+            </li>
+            <li>
+                <a href="{% url 'blogs:blogs' %}">
+                    Blogs
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    Contact
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="login-enroll">
+        <div
+            class="login-enroll-left"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasRight"
+            aria-controls="offcanvasRight"
+        >
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="login-enroll-right">
+            <a data-bs-toggle="modal" data-bs-target="#exampleModal"
+                style="cursor: pointer;">
+                Donate
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul>
+            <li>
+                <a href="{% url 'home:home' %}">
+                    Home
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    TedTalks
+                </a>
+            </li>
+            <li>
+                <a href="{% url 'courses:courses' %}">
+                    Courses
+                </a>
+            </li>
+            <li>
+                <a href="{% url 'blogs:blogs' %}">
+                    Blogs
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    Contact
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+<hr>
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Donation Options</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-body__content">
+                {% for payment in payments %}
+                    <div class="modal-body__content-img">
+                        <img 
+                            src="{{ payment.image.url }}" alt="">
+                    </div>
+                    <div class="modal-body__content-payment-info">
+                        <div>{{ payment.identifier }}</div>
+                        <div class="copy-container" onclick="copyToClipboard()">
+                            <span id="copyText">{{ payment.account_number }}</span>
+                            <i class="fas fa-copy copy-icon"></i>
+                            <div class="copied-text" id="copiedMessage">Copied!</div>
+                        </div>           
+                    </div>
+                {% endfor %} 
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script>
+        function copyToClipboard() {
+            const text = document.getElementById("copyText").innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const copiedMessage = document.getElementById("copiedMessage");
+                copiedMessage.classList.add("show");
+                setTimeout(() => copiedMessage.classList.remove("show"), 1500);
+            });
+        }
+    </script>

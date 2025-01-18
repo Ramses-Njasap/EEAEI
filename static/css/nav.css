@@ -1,0 +1,254 @@
+nav {
+    background-color: var(--primary-background);
+    padding: calc(var(--base-size) * .625) calc(var(--base-size) * 1.875);
+    color: var(--secondary-color);
+    height: calc(var(--base-size) * 2.5);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .left-nav {
+    display: flex;
+    flex-direction: row;
+    font-size: calc(var(--base-size) * .875);
+}
+
+nav .left-nav .enquire {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-right: calc(var(--base-size) * .875);
+    text-transform: capitalize;
+}
+
+nav .left-nav .enquire span {
+    background-color: var(--secondary-color);
+    height: calc(var(--base-size) * 1.25);
+    width: calc(var(--base-size) * 1.25);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: calc(var(--base-size) * .5);
+}
+
+nav .left-nav .enquire span i {
+    color: var(--primary-background);
+    font-size: var(--base-size);
+}
+
+nav .left-nav .email span {
+    margin-right: calc(var(--base-size) * .5);
+}
+
+nav .left-nav .email a {
+    text-decoration: none;
+    color: inherit
+}
+
+nav .update {
+    font-family: var(--font-header);
+    font-size: calc(var(--base-size) * 1.25);
+    text-transform: capitalize;
+}
+
+nav .update span {
+    color: var(--tertiary-color);
+    font-weight: bold;
+}
+
+/* Styles for smaller screens (mobile) */
+@media screen and (max-width: 768px) {
+    nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column; /* Stack items vertically */
+    }
+
+    nav .left-nav {
+        display: none; /* Hide the left-nav on mobile */
+    }
+
+    nav .update {
+        display: block; /* Keep the update container */
+        text-align: center; /* Center text horizontally */
+    }
+
+    nav .update span {
+        display: inline-block; /* Make span an inline-block */
+        visibility: visible; /* Ensure the span is visible */
+    }
+}
+
+
+.header {
+    background-color: var(--body-background);
+    height: calc(var(--base-size) * 4.25);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: calc(var(--base-size) * .625) calc(var(--base-size) * 1.875);
+}
+
+.header .logo a {
+    text-decoration: none;
+    color: inherit;
+    font-family: var(--font-header);
+    font-weight: bold;
+    font-size: calc(var(--base-size) * 2.25);
+}
+
+.header .logo a img {
+    width: calc(var(--base-size) * 3);
+    height: calc(var(--base-size) * 3);
+
+}
+
+.header .nav-links ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: calc(var(--base-size) * 1.75);
+}
+
+.header .nav-links ul li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-left: calc(var(--base-size) * 1.5);
+    margin-right: calc(var(--base-size) * 1.5);
+}
+
+.header .nav-links ul li a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.header .nav-links ul li a:hover {
+    color: var(--primary-background);
+    font-weight: bold;
+}
+
+.header .login-enroll {
+    margin-top: calc(var(--base-size) * 1);
+    display: flex;
+    flex-direction: row;
+}
+
+.header .login-enroll .login-enroll-left {
+    display: none;
+}
+
+.header .login-enroll div i {
+    margin-right: calc(var(--base-size) * 1.5);
+    font-size: calc(var(--base-size) * 1.875);
+    cursor: pointer;
+}
+
+.header .login-enroll div a {
+    background-color: var(--primary-background);
+    padding: calc(var(--base-size) * .6722625) calc(var(--base-size) * 1.6342125);
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-family: var(--font-header);
+    border-radius: calc(var(--base-size) * .5);
+}
+
+/* Styles for smaller screens (mobile) */
+@media screen and (max-width: 1024px) {
+    .header .nav-links {
+        display: none;
+    }
+
+    .header .login-enroll .login-enroll-left {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .header .login-enroll .login-enroll-right a {
+        display: none;
+    }
+}
+
+
+.offcanvas-body ul {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--base-size);
+    padding-right: calc(var(--base-size) * 1.5);
+}
+
+.offcanvas-body ul li {
+    margin: calc(var(--base-size) * .5) 0;
+    border-bottom: calc(var(--base-size) * 0.2) solid var(--primary-color);
+    list-style: none;
+}
+
+.offcanvas-body ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.modal-body__content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.modal-body__content .modal-body__content-img {
+    width: 60px;
+    height: 30px;
+}
+
+.modal-body__content .modal-body__content-img img {
+    width: 100%;
+    height: 100%;
+}
+
+.modal-body__content .modal-body__content-payment-info {
+    margin-left: 10px;
+}
+
+.copy-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.copy-icon {
+    margin-left: 10px;
+    color: #333;
+    transition: color 0.3s;
+}
+
+.copy-icon:hover {
+    color: #007bff;
+}
+
+.copied-text {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #007bff;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.copied-text.show {
+    opacity: 1;
+}

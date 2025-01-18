@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    Courses
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+    <link
+        rel="stylesheet"
+        href="{% static 'css/courses/courses.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/courses/header.css' %}"
+    >
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+{% include "courses/header.html" %}
+
+<div class="courses__holder">
+    {% if courses %}
+        {% for course in courses %}
+            {% include "course-card.html" with course=course %}
+        {% endfor %}
+    {% else %}
+        <p class="no-search">No courses found matching your search.</p>
+    {% endif %}
+</div>
+
+{% endblock "content" %}
+
+{% block "script_tags" %}
+    <script
+        src="{% static 'js/home/expertise.js' %}"
+    >
+    </script>
+    <script
+    src="{% static 'js/home/gallery.js' %}"
+>
+</script>
+{% endblock "script_tags" %}

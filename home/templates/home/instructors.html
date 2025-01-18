@@ -1,0 +1,22 @@
+<div class="home__instructors">
+    <div class="home__instructors-top">
+        <div class="home__instructors__top-left">
+            <div class="home__instructors__top__left-title">
+                our team
+            </div>
+            <div class="home__instructors__top__left-header">
+                our experienced <span>instructors</span>
+            </div>
+        </div>
+        <div class="home__instructors__top-right">
+            <a href="">
+                
+            </a>
+        </div>
+    </div>
+    <div class="home__instructors-bottom">
+        {% for tutor in tutors %}
+            {% include "instructor-card.html" with tutor=tutor %}
+        {% endfor %}
+    </div>
+</div>

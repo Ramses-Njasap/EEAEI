@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    Login
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+    <link
+        rel="stylesheet"
+        href="{% static 'css/accounts/login.css' %}"
+    >
+
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+<div class="accounts__login">
+    <div class="accounts__login-container">
+        <div class="accounts__login__container-header">Login</div>
+        {% if error %}
+            <div class="accounts__login__container-error">{{ error }}</div>
+        {% endif %}
+        <form class="accounts__login__container-form" method="POST">
+            {% csrf_token %}
+            <input type="text" name="identifier" placeholder="Email or Phone" required><br>
+            <input type="password" name="password" placeholder="Password" required><br>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</div>
+
+{% endblock "content" %}

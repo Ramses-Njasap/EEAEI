@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    Home
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/header.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/what-we-do.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/course-category.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/expertise.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/popular-courses.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/gallery.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/partners.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/instructors.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/home/blog.css' %}"
+    >
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+{% include "home/header.html" %}
+
+{% include "home/what-we-do.html" %}
+
+{% include "home/course-category.html" with course_categories=course_categories %}
+
+{% include "home/expertise.html" %}
+
+{% include "home/popular-courses.html" with courses=courses %}
+
+{% include "home/gallery.html" %}
+
+{% include "home/partners.html" %}
+
+{% include "home/instructors.html" with tutors=tutors %}
+
+{% include "home/blog.html" with blogs=blogs %}
+
+{% endblock "content" %}
+
+{% block "script_tags" %}
+    <script
+        src="{% static 'js/home/expertise.js' %}"
+    >
+    </script>
+    <script
+    src="{% static 'js/home/gallery.js' %}"
+>
+</script>
+{% endblock "script_tags" %}

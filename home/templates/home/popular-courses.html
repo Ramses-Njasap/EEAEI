@@ -1,0 +1,29 @@
+<div class="home__popular-courses">
+    <div class="popular-courses__top">
+        <div>
+            <div class="popular-courses__trending-tag">
+                Trending Courses
+            </div>
+            <div class="popular-courses__header">
+                Explore Popular <span> Courses</span>
+            </div>
+        </div>
+        <div>
+            <div>
+                <a href="">
+                    Trending courses
+                </a>
+            </div>
+            <div>
+                <a href="">
+                    More courses
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="popular-courses__bottom">
+        {% for course in courses %}
+            {% include "course-card.html" with course=course %}
+        {% endfor %}
+    </div>
+</div>

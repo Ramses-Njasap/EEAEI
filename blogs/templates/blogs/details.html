@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    Blogs
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+    <link
+        rel="stylesheet"
+        href="{% static 'css/blogs/blogs.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/blogs/details.css' %}"
+    >
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+<div class="blogs__holder">
+    <div class="blogs__header">
+        <div class="blogs__header-top">
+            {{ blog.title }}
+        </div>   
+    </div>
+
+    <div class="blog-detail__container">
+        <div class="image-holder">
+            <div class="image">
+                <img
+                    src="{{ blog.image_url.url }}" alt="">
+            </div>
+            <div class="blog-info">
+                <div class="category">
+                    <div class="category-cat">
+                        Category
+                    </div>
+                    <div class="cat-data">
+                        {{blog.category}}
+                    </div>
+                </div>
+                <div class="date">
+                    <div class="date-cat">Date posted</div>
+                    <div class="cat-data">{{blog.created_at}}</div>
+                </div>
+            </div>
+            <div class="content">
+                {{blog.content|safe}}
+            </div>
+        </div>
+        <div class="extra">
+            {% for blog in blogs %}
+            <div class="blog__card">
+                <div class="blog__card-img">
+                    <img
+                        src="{{blog.image_url.url}}"
+                        alt="BLOG IMAGE URL"
+                    >
+                </div>
+                <div class="blog__card-content">
+                    <div class="blog__card__content-category">
+                        <i class="fa-solid fa-folder"></i> {{blog.category|slice:":7"}}
+                    </div>
+                    <div class="blog__card__content-header">
+                        {{blog.title|slice:":18"}}
+                    </div>
+                    <div class="blog__card__content-text">
+                        {{blog.short|slice:":150"}}...
+                    </div>
+                    <div class="blog__card__content-action">
+                        <a href="{% url 'blogs:details' blog.pk %}">
+                            read more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+        </div>
+    </div>
+</div>
+
+{% endblock "content" %}
+
+{% block "script_tags" %}
+{% endblock "script_tags" %}

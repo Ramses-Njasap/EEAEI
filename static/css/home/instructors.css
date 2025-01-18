@@ -1,0 +1,75 @@
+.home__instructors {
+    width: 100%;
+    padding: calc(var(--base-size) * 5) calc(var(--base-size) * 3.75);
+}
+
+.home__instructors .home__instructors-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: capitalize;
+}
+
+.home__instructors .home__instructors-top .home__instructors__top-left .home__instructors__top__left-title {
+    font-size: calc(var(--base-size) * .875);
+    font-weight: 600;
+    color: var(--primary-background);
+}
+
+.home__instructors .home__instructors-top .home__instructors__top-left .home__instructors__top__left-header {
+    font-size: calc(var(--base-size) * 2.5306375);
+    font-weight: 900;
+    font-family: var(--font-header);
+}
+
+.home__instructors .home__instructors-top .home__instructors__top-left .home__instructors__top__left-header span {
+    color: var(--primary-background);
+}
+
+.home__instructors .home__instructors-top .home__instructors__top-right a::before {
+    content: "view all instructors";
+}
+
+.home__instructors .home__instructors-top .home__instructors__top-right a {
+    text-decoration: none;
+    padding: calc(var(--base-size) * .66088125) calc(var(--base-size) * 1.59439375);
+    border-radius: calc(var(--base-size) * .5);
+    background-color: var(--primary-background);
+    color: var(--secondary-color);
+    font-family: var(--font-header);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+
+@media screen and (max-width: 768px) {
+    .home__instructors .home__instructors-top .home__instructors__top-right a::before {
+        content: "instructors";
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .home__instructors .home__instructors-top .home__instructors__top-right a::before {
+        content: "view all instructors";
+    }
+
+    .home__instructors .home__instructors-top .home__instructors__top-right a {
+        margin: auto;
+        margin-top: var(--base-size);
+    }
+
+    .home__instructors .home__instructors-top {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.home__instructors .home__instructors-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: var(--base-size);
+}

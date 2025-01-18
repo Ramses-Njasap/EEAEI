@@ -1,0 +1,34 @@
+{% load static %}
+
+<div class="base__instructor-card">
+    <div class="instructor__card-image">
+        <img
+            src="{{tutor.image_url.url}}"
+            alt="instructor 1 JPG"
+        >
+    </div>
+    <div class="instructor__card-info">
+        <div class="instructor__card__info-name">
+            {{tutor.name}}
+        </div>
+        <div class="instructor__card__info-basic">
+            <div class="instructor__card__info__basic-course-name">
+                {{tutor.expertise}}
+            </div>
+            <div class="instructor__card__info__basic-social-media">
+                <a href="{{tutor.facebook_url}}" target="_blank">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="{{tutor.linkedin_url}}" target="_blank">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="{{tutor.instagram_url}}" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="{{tutor.twitter_url}}" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

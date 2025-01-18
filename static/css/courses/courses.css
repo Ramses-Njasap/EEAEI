@@ -1,0 +1,20 @@
+body {
+    background-color: var(--secondary-color);
+}
+
+.courses__holder {
+    padding: calc(var(--base-size) * 3) calc(var(--base-size) * 2.75);
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.no-search {
+    text-align: center;
+    font-size: calc(var(--base-size) * 2.1334);
+    font-family: var(--font-header);
+    font-weight: 900;
+    margin: auto;
+}

@@ -1,0 +1,35 @@
+{% load static %}
+
+
+<div class="base__course-card">
+    <div class="course-card__top">
+        <img
+            src="{{course.image_url.url}}"
+            alt="Course Image JPG"
+        >
+    </div>
+    <div class="course-card__bottom">
+        <div class="course-card__info">
+            <div>
+                
+            </div>
+        </div>
+        <div class="course-card__title">
+            {{ course.title|slice:":18" }}
+        </div>
+        <div class="course-card__text">
+            {{course.short_description|slice:":30"}}
+        </div>
+        <hr>
+        <div class="course-card__actions">
+            <div>
+                <i class="fa-solid fa-clock"></i> {{ course.start_date|date:"M d, Y" }}
+            </div>
+            <div>
+                <a href="{% url 'courses:details' course.pk %}">
+                    Enroll
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

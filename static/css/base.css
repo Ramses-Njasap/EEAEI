@@ -1,0 +1,38 @@
+/* base.css */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@200..800&display=swap');
+
+:root {
+    --primary-background: #14452f;
+    --secondary-background: #ffd700;
+    --primary-color: #394630;
+    --secondary-color: #ffffff;
+    --tertiary-color: #2ecc71;
+    --body-background: #f2f8f1;
+    --base-size: 1rem;
+    --font-normal: "Manrope", "serif";
+    --font-header: "DM Sans", serif;
+    --box-shadow: rgba(57, 70, 48, .25);
+    --error-color: #a52a2a;
+}
+
+/* :root {
+    --primary-background: #ffd700;
+    --secondary-background: #ffd700;
+    --primary-color: #394630;
+    --secondary-color: #2b2b2b;
+    --tertiary-color: #a52a2a;
+    --body-background: #f2f8f1;
+    --base-size: 1rem;
+    --font-normal: "Manrope", "serif";
+    --font-header: "DM Sans", serif;
+    --box-shadow: rgba(255, 215, 0, 0.25);
+    --error-color: #a52a2a;
+} */
+
+
+body {
+    font-size: var(--base-size);
+    font-family: var(--font-normal);
+    color: var(--primary-color);
+    background-color: var(--body-background);
+}

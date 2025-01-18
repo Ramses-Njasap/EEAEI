@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    Teds
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+    <link
+        rel="stylesheet"
+        href="{% static 'css/teds/header.css' %}"
+    >
+
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+{% include "teds/header.html" with categories=categories topics=topics %}
+
+{% endblock "content" %}

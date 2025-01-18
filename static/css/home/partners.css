@@ -1,0 +1,5 @@
+.home__partners {
+    width: 100%;
+    padding: calc(var(--base-size) * 5) calc(var(--base-size) * 3.75);
+    background-color: var(--secondary-color);
+}

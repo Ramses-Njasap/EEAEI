@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    About
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+
+    <link
+        rel="stylesheet"
+        href="{% static 'css/about/header.css' %}"
+    >
+
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+{% include "about/header.html" %}
+
+{% endblock "content" %}
+
+{% block "script_tags" %}
+
+{% endblock "script_tags" %}

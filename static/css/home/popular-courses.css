@@ -1,0 +1,89 @@
+.home__popular-courses {
+    width: 100%;
+    padding: calc(var(--base-size) * 5) calc(var(--base-size) * 3.75);
+    background-color: var(--secondary-color);
+}
+
+.home__popular-courses .popular-courses__top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(1) .popular-courses__trending-tag {
+    font-size: calc(var(--base-size) * .875);
+    color: var(--primary-background);
+    font-weight: 700;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(1) .popular-courses__header {
+    font-size: calc(var(--base-size) * 2.5987);
+    font-family: var(--font-header);
+    font-weight: 900;
+    text-transform: capitalize;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(1) .popular-courses__header span {
+    color: var(--primary-background);
+    text-decoration: underline;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(2) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(2) div:nth-child(1) {
+    margin-right: calc(var(--base-size) * 1);
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(2) div a {
+    padding: calc(var(--base-size) * .6722625) calc(var(--base-size) * 1.6342125);
+    border-radius: calc(var(--base-size) * .5);
+    font-family: var(--font-header);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(2) div:nth-child(1) a {
+    background-color: var(--tertiary-color);
+    color: var(--primary-background);
+    cursor: not-allowed;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(2) div:nth-child(2) a {
+    background-color: var(--primary-background);
+    color: var(--secondary-color);
+    transition: background-color 3s ease, color 3s ease;
+    cursor: pointer;
+}
+
+.home__popular-courses .popular-courses__top div:nth-child(2) div:nth-child(2) a:hover {
+    background-color: var(--tertiary-color);
+    color: var(--primary-background);
+}
+
+
+@media screen and (max-width: 1024px) {
+    .home__popular-courses .popular-courses__top {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .home__popular-courses .popular-courses__top div:nth-child(2) div a {
+        margin-top: calc(var(--base-size) * 1);
+    }
+}
+
+.home__popular-courses .popular-courses__bottom {
+    margin-top: calc(var(--base-size) * 3);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: left;
+    align-items: center;
+}

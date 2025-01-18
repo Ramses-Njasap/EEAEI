@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block "title_tag" %}
+    Blogs
+{% endblock "title_tag" %}
+
+{% block "link_tags" %}
+    <link
+        rel="stylesheet"
+        href="{% static 'css/blogs/blogs.css' %}"
+    >
+    <link
+        rel="stylesheet"
+        href="{% static 'css/blogs/header.css' %}"
+    >
+{% endblock "link_tags" %}
+
+{% block "content" %}
+
+{% include "blogs/header.html" %}
+
+<div class="blogs__holder">
+    {% if blogs %}
+        {% for blog in blogs %}
+            <div class="blog__card">
+                <div class="blog__card-img">
+                    <img
+                        src="{{blog.image_url.url}}"
+                        alt="BLOG IMAGE URL"
+                    >
+                </div>
+                <div class="blog__card-content">
+                    <div class="blog__card__content-category">
+                        <i class="fa-solid fa-folder"></i> {{blog.category|slice:":7"}}
+                    </div>
+                    <div class="blog__card__content-header">
+                        {{blog.title|slice:":18"}}
+                    </div>
+                    <div class="blog__card__content-text">
+                        {{blog.short|slice:":150"}}...
+                    </div>
+                    <div class="blog__card__content-action">
+                        <a href="{% url 'blogs:details' blog.pk %}">
+                            read more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p class="no-search">No courses found matching your search.</p>
+    {% endif %}
+</div>
+
+{% endblock "content" %}
+
+{% block "script_tags" %}
+{% endblock "script_tags" %}

@@ -1,0 +1,51 @@
+{% load static %}
+
+<div class="home__blog">
+    <div class="blog__left">
+        <div class="blog__left-title">
+            now trending
+        </div>
+        <div class="blog__left-header">
+            news & blogs
+        </div>
+        <div class="blog__left-text">
+            Pellentesque habitant morbi tristique senectus et netus et malesuada
+            fames ac turpis et malesuada fames ac ante ipsum primis in faucibus. 
+            Vestibu tium.
+        </div>
+        <div class="blog__left-image">
+            <img
+                src="{% static 'images/blog/blog.png' %}"
+                alt=""
+            >
+        </div>
+    </div>
+    <div class="blog__right">
+        {% for blog in blogs %}
+            <div class="blog__right-card">
+                <div class="blog__right__card-image">
+                    <img
+                        src="{{blog.image}}"
+                        alt="Blog 1 Webp"
+                    >
+                </div>
+                <div class="blog__right__card-content">
+                    <div class="blog__right__card__content-category">
+                        <i class="fa-solid fa-folder"></i> {{blog.category|slice:":7"}}
+                    </div>
+                    <div class="blog__right__card__content-header">
+                        {{blog.title|slice:":18"}}
+                    </div>
+                    <div class="blog__right__card__content-text">
+                        {{blog.content|slice:":150"}}...
+                    </div>
+                    <div class="blog__right__card__content-action">
+                        <a href="">
+                            read more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+</div>

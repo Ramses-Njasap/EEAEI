@@ -1,0 +1,19 @@
+.about__header {
+    width: 90%;
+    margin: auto;
+    background-color: var(--primary-background);
+    border-radius: calc(var(--base-size) * .5);
+    align-items: baseline;
+}
+
+.about__header .about__header-top {
+    padding-top: 10vh;
+    padding-right: 30px;
+    padding-bottom: 0;
+    font-size: calc(var(--base-size) * 10);
+    font-family: var(--font-header);
+    color: var(--secondary-color);
+    font-weight: 900;
+    text-align: right;
+    bottom: 0;
+}

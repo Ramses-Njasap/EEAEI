@@ -1,0 +1,64 @@
+<div class="teds__header">
+    <div class="search-container">
+        <form class="search-container-form" action="" method="get">
+            <div class="form-content">
+                <input
+                    type="text"
+                    name="query"
+                    class="search-input"
+                    placeholder="Search TED Talks..."
+                    required
+                >
+                <button
+                    type="submit"
+                    class="search__button"
+                >
+                    <i class="fa fa-search" style="color: #666;"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+    <div class="teds__header-left">
+        <div class="teds__header__left-categories">
+            <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Categories
+            </button>
+            <ul class="dropdown-menu">
+                {% if categories %}
+                    {% for category in categories %}
+                        <li>
+                            <a class="dropdown-item" href="?category={{category.name}}">
+                                {{category.name}}
+                            </a>
+                        </li>
+                    {% endfor %}
+                {% else %}
+                    <div class="text-center">no category found</div>
+                {% endif %}
+            </ul>
+        </div>
+        <div class="teds__header__left-reset">
+            <a href="{% url 'teds:teds' %}">
+                Reset
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="teds__sub-header">
+    <div class="teds__sub-header-text">
+        TED Talks: Discover ideas worth spreading
+    </div>
+
+    <div class="teds__sub-header-topics">
+        {% if topics %}
+            {% for topic in topics %}
+                <a class="topic-id" href="?topic={{topic.name}}">
+                    {{topic.name}}
+                </a>
+            {% endfor %}
+        {% else %}
+            <div>No topics found</div>
+        {% endif %}
+    </div>
+</div>

@@ -1,0 +1,45 @@
+{% load static %}
+
+<div class="home__course-category">
+    <div class="header">
+        <div>
+            Popular LMS
+        </div>
+        <div>
+            Popular Category <span>Courses</span>
+        </div>
+        <div>
+            Accumsan sit amet nulla facilisi morbi tempus iaculis urna. Quam elementum pulvinar etiam non quam lacus suspendisse. Ut placerat orci nulla pellentesque dignissim.
+
+        </div>
+    </div>
+    <div class="cards">
+        {% for category in course_categories %}
+            <a href="" class="card">
+                <div>
+                    <div class="svg">
+                        {% if category.svg %}
+                            <img
+                                src="{{category.svg.url}}"
+                                alt="Business & Finance SVG"
+                            >
+                        {% else %}
+                            <img
+                                src="{% static 'images/home/course-category-svgs/business-finance.svg' %}"
+                                alt="Business & Finance SVG"
+                            >
+                        {% endif %}
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="head">
+                        {{category.name|slice:":30"}}
+                    </div>
+                    <div class="course-count">
+                        {{category.course_count}} Course(s)
+                    </div>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+</div>

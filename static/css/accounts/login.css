@@ -1,0 +1,46 @@
+.accounts__login {
+    width: 100%;
+}
+
+.accounts__login .accounts__login-container {
+    width: 50%;
+    background-color: var(--secondary-color);
+    box-shadow: var(--box-shadow);
+    border-radius: calc(var(--base-size) * .5);
+    margin: auto;
+    margin-top: calc(var(--base-size) * 2);
+    padding: calc(var(--base-size) * 2.75) calc(var(--base-size) * 3.75);
+}
+
+.accounts__login .accounts__login-container .accounts__login__container-header {
+    font-size: calc(var(--base-size) * 2.1875);
+    font-family: var(--font-header);
+    font-weight: 900;
+    text-align: center;
+}
+
+.accounts__login .accounts__login-container .accounts__login__container-error {
+    padding: calc(var(--base-size) * .5);
+    background-color: var(--error-color);
+    color: var(--primary-color);
+    border-radius: calc(var(--base-size) * .5);
+    margin-bottom: var(--base-size);
+}
+
+.accounts__login .accounts__login-container .accounts__login__container-form input {
+    width: 100%;
+    padding: calc(var(--base-size) * 1);
+    border-radius: calc(var(--base-size) * .5);
+    margin-bottom: var(--base-size);
+    outline: none;
+    border: calc(var(--base-size) * .0625) solid var(--primary-color);
+}
+
+.accounts__login .accounts__login-container .accounts__login__container-form button {
+    width: 100%;
+    padding: calc(var(--base-size) * 1);
+    border-radius: calc(var(--base-size) * .5);
+    margin-bottom: var(--base-size);
+    outline: none;
+    border: calc(var(--base-size) * .0625) solid var(--primary-color);
+}

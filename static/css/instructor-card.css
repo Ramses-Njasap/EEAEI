@@ -1,0 +1,75 @@
+.base__instructor-card {
+    margin: calc(var(--base-size) * 1);
+    width: calc(var(--base-size) * 18.5);
+    border: calc(var(--base-size) * .5);
+}
+
+.base__instructor-card .instructor__card-image {
+    width: 100%;
+    height: calc(var(--base-size) * 21.25);
+    border-top-left-radius: calc(var(--base-size) * .5);
+    border-top-right-radius: calc(var(--base-size) * .5);
+}
+
+.base__instructor-card .instructor__card-image img {
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+}
+
+.base__instructor-card .instructor__card-info {
+    padding: calc(var(--base-size) * 1.875) calc(var(--base-size) * .9375);
+    background-color: var(--primary-background);
+    border-bottom-left-radius: calc(var(--base-size) * .5);
+    border-bottom-right-radius: calc(var(--base-size) * .5);
+    text-align: center;
+    color: var(--secondary-color);
+    font-family: var(--font-header);
+}
+
+.base__instructor-card .instructor__card-info .instructor__card__info-name {
+    font-size: calc(var(--base-size) * 1.27644375);
+    font-weight: 600;
+}
+
+.base__instructor-card .instructor__card-info .instructor__card__info-basic .instructor__card__info__basic-course-name {
+    font-size: calc(var(--base-size) * .9375);
+    font-weight: 400;
+    display: block;
+    transition: display 3s ease-in-out;
+}
+
+.base__instructor-card .instructor__card-info .instructor__card__info-basic .instructor__card__info__basic-social-media {
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    transition: display 3s ease;
+}
+
+.base__instructor-card .instructor__card-info .instructor__card__info-basic .instructor__card__info__basic-social-media a {
+    margin: calc(var(--base-size) * .25);
+    padding: calc(var(--base-size) * .25) calc(var(--base-size) * .5);
+    background-color: transparent;
+    border: calc(var(--base-size) * .0625) solid var(--tertiary-color);
+    color: var(--secondary-color);
+    font-weight: 600;
+    border-radius: calc(var(--base-size) * .5);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 1.5s ease, color 1.5s ease;
+}
+
+.base__instructor-card .instructor__card-info .instructor__card__info-basic .instructor__card__info__basic-social-media a:hover {
+    background-color: var(--tertiary-color);
+    color: var(--primary-background);
+}
+
+.base__instructor-card:hover .instructor__card-info .instructor__card__info-basic .instructor__card__info__basic-course-name {
+    display: none;
+}
+
+.base__instructor-card:hover .instructor__card-info .instructor__card__info-basic .instructor__card__info__basic-social-media {
+    display: flex;
+}

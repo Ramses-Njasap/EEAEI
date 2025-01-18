@@ -1,0 +1,240 @@
+.home__expertise {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding: calc(var(--base-size) * 5) calc(var(--base-size) * 3.75);
+}
+
+.home__expertise .left,
+.home__expertise .right {
+    width: 50%;
+}
+
+.home__expertise .left .main-image {
+    border-radius: calc(var(--base-size) * .5);
+    height: calc(var(--base-size) * 43.75);
+    width: 100%;
+}
+
+.home__expertise .left {
+    position: relative;
+}
+
+.home__expertise .left .main-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    z-index: 1;
+}
+
+.home__expertise .left .video-thumbnail {
+    width: calc(var(--base-size) * 15.625);
+    height: calc(var(--base-size) * 15.625);
+    border-radius: calc(var(--base-size) * .5);
+    position: absolute;
+    top: 55%;
+    left: 83%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.home__expertise .left .video-thumbnail .thumbnail {
+    height: inherit;
+    width: inherit;
+    border-radius: inherit;
+    position: relative;
+}
+
+.home__expertise .left .video-thumbnail .thumbnail img {
+    height: inherit;
+    width: inherit;
+    border-radius: inherit;
+}
+
+.home__expertise .left .video-thumbnail .thumbnail .thumbnail-text {
+    position: absolute;
+    top: 86%;
+    left: 50%;
+    border-bottom-right-radius: calc(var(--base-size) * .5);
+    border-bottom-left-radius: calc(var(--base-size) * .5);
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    text-align: left;
+    color: var(--secondary-color);
+    display: flex;
+    flex-direction: column;
+    width: calc(var(--base-size) * 15.625);
+    padding: calc(var(--base-size) * .5) calc(var(--base-size) * 1);
+    background-color: rgba(0, 0, 0, .4);
+}
+
+.home__expertise .left .video-thumbnail .thumbnail .thumbnail-text span:nth-child(1) {
+    font-size: calc(var(--base-size) * 1.25);
+    font-family: var(--font-header);
+    font-weight: 700;
+}
+
+.home__expertise .left .video-thumbnail .thumbnail .play-icon {
+    position: absolute;
+    top: 55%;
+    left: 98%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    width: calc(var(--base-size) * 3.125);
+    height: calc(var(--base-size) * 3.125);
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--primary-background);
+    color: var(--secondary-color);
+    cursor: pointer;
+    box-shadow: none;
+    transition: color 0s ease, background-color 3s ease, box-shadow 3s ease;
+}
+
+.home__expertise .left .video-thumbnail .thumbnail .play-icon:hover {
+    color: var(--primary-color);
+    background-color: var(--tertiary-color);
+    box-shadow: var(--box-shadow);
+}
+
+.home__expertise .right {
+    padding-left: calc(var(--base-size) * 3.75);
+}
+
+.home__expertise .right .expertise__title {
+    font-size: calc(var(--base-size) * .875);
+    color: var(--primary-background);
+}
+
+.home__expertise .right .expertise__header {
+    width: 100%;
+    font-size: calc(var(--base-size) * 2.5987);
+    font-weight: 900;
+    font-family: var(--font-header);
+    color: var(--primary-color);
+    margin-top: calc(var(--base-size) * .5);
+}
+
+.home__expertise .right .expertise__header span {
+    color: var(--primary-background);
+}
+
+.home__expertise .right .expertise__text {
+    margin-top: calc(var(--base-size) * .5);
+}
+
+.home__expertise .right .expertise__achievement {
+    margin-top: calc(var(--base-size) * 2.1875);
+}
+
+.home__expertise .right .expertise__achievement div {
+    margin-bottom: calc(var(--base-size) * .5);
+}
+
+.home__expertise .right .expertise__achievement .progress-container {
+    width: 100%;
+    max-width: calc(var(--base-size) * 37.5);
+}
+
+.home__expertise .right .expertise__achievement .progress-container .progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: calc(var(--base-size) * .3125);
+    font-weight: 500;
+    font-size: calc(var(--base-size) * .875);
+}
+
+.home__expertise .right .expertise__achievement .progress-container .progress-bar {
+    width: 100%;
+    height: calc(var(--base-size) * .875);
+    background-color: var(--secondary-color);
+    border-radius: calc(var(--base-size) * .5);
+    overflow: hidden;
+    position: relative;
+    margin-bottom: calc(var(--base-size) * 1.25);
+}
+
+.home__expertise .right .expertise__achievement .progress-container .progress-bar .progress-bar-inner {
+    height: 100%;
+    background-color: var(--primary-background);
+    width: 0%;
+    transition: width 0.3s ease-in-out;
+}
+
+.home__expertise .right .expertise__achievement .progress-container .progress-bar .progress-bar-inner .progress-percentage {
+    position: absolute;
+    right: calc(var(--base-size) * .625);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: calc(var(--base-size) * .875);
+    color: var(--secondary-color);
+}
+
+.home__expertise .right .expertise__action {
+    margin-top: calc(var(--base-size) * 2.1875);
+}
+
+.home__expertise .right .expertise__action a::before {
+    content: "Explore TEDs Talks";
+}
+
+.home__expertise .right .expertise__action a {
+    text-decoration: none;
+    padding: calc(var(--base-size) * 1) calc(var(--base-size) * 3);
+    background-color: var(--primary-background);
+    color: var(--secondary-color);
+    font-family: var(--font-header);
+    box-shadow: var(--box-shadow);
+    font-weight: 600;
+    border-radius: calc(var(--base-size) * .5);
+    transition: color 0.3s ease;
+}
+
+.home__expertise .right .expertise__action a:hover {
+    color: var(--tertiary-color);
+}
+
+
+@media screen and (max-width: 1000px) {
+    .home__expertise {
+        flex-direction: column;
+    }
+
+    .home__expertise .left,
+    .home__expertise .right {
+        width: 100%;
+    }
+
+    .home__expertise .right {
+        margin-top: calc(var(--base-size) * 1.5);
+        text-align: center;
+    }
+
+    .home__expertise .right .expertise__achievement .progress-container {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .home__expertise .right .expertise__action a::before {
+        content: "TEDs Talks";
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .home__expertise .right .expertise__action a::before {
+        content: "TEDs";
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .home__expertise .left {
+        display: none;
+    }
+}
